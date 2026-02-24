@@ -13,10 +13,10 @@ Como administrador, quiero gestionar usuarios del sistema para administrar sus r
 ## Criterios de Aceptación
 
 - El sistema debe permitir visualizar usuarios registrados.
-- El sistema debe permitir editar información de usuarios.
-- El sistema debe permitir cambiar roles.
-- El sistema debe permitir activar o desactivar usuarios.
-- El sistema debe permitir eliminar usuarios.
+- El sistema debe permitir listar usuarios registrados.
+- El sistema debe permitir modificar la información de usuarios.
+- El sistema debe permitir habilitar usuarios.
+- El sistema debe permitir deshabilitar usuarios.
 
 ---
 
