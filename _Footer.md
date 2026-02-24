@@ -1,7 +1,8 @@
+<div align="center">
 ---
 
 ## Información del Proyecto
-<div align="center">
+
 Observatorio-CTI  
 Centro de Diseño e Innovación Tecnológica Industrial (CDITI)  
 SENA – Regional Risaralda  
