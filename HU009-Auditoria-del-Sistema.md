@@ -12,7 +12,6 @@ Como sistema, quiero registrar las acciones realizadas dentro de la plataforma p
 
 ## Criterios de Aceptación
 
-- El sistema debe registrar acciones relevantes realizadas por los usuarios.
-- Debe almacenar fecha, hora y usuario responsable.
-- La información de auditoría no debe ser modificable.
-- Solo usuarios autorizados deben poder consultar los registros.
+- Las acciones realizadas dentro del sistema deben contar con un registro histórico.
+- El registro debe incluir usuario, acción y fecha.
+- El historial debe poder consultarse.
