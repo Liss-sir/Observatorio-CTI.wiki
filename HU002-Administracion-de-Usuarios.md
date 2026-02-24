@@ -23,34 +23,27 @@ Como administrador, quiero gestionar usuarios del sistema para administrar sus r
 ## Escenarios (Given / When / Then)
 
 ### Escenario 1: Visualizar usuarios
-**Given** que el administrador ha iniciado sesión  
-**When** accede al módulo de usuarios  
-**Then** el sistema debe mostrar la lista de usuarios registrados  
+**Given** que el administrador accede al módulo de usuarios  
+**When** consulta la lista de usuarios  
+**Then** el sistema debe mostrar todos los usuarios registrados  
 
 ---
 
-### Escenario 2: Editar usuario
-**Given** que el administrador visualiza un usuario  
-**When** modifica su información  
-**Then** el sistema debe actualizar los datos correctamente  
-
----
-
-### Escenario 3: Cambiar rol
+### Escenario 2: Modificar usuario
 **Given** que el administrador selecciona un usuario  
-**When** cambia el rol asignado  
-**Then** el sistema debe actualizar los permisos del usuario  
+**When** edita su información y guarda los cambios  
+**Then** el sistema debe actualizar la información correctamente  
 
 ---
 
-### Escenario 4: Desactivar usuario
-**Given** que el administrador selecciona un usuario activo  
-**When** decide desactivarlo  
-**Then** el usuario no podrá iniciar sesión  
+### Escenario 3: Habilitar usuario
+**Given** que un usuario está deshabilitado  
+**When** el administrador lo habilita  
+**Then** el usuario debe poder iniciar sesión  
 
 ---
 
-### Escenario 5: Eliminar usuario
-**Given** que el administrador selecciona un usuario  
-**When** confirma la eliminación  
-**Then** el sistema debe eliminar el registro del usuario  
+### Escenario 4: Deshabilitar usuario
+**Given** que el administrador deshabilita un usuario  
+**When** el usuario intenta iniciar sesión  
+**Then** el sistema debe impedir el acceso  
