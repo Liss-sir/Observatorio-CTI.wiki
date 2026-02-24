@@ -19,3 +19,5 @@ La información contenida en el sistema tiene fines formativos y de análisis es
 
 © 2026 – Observatorio-CTI  
 SENA – Regional Risaralda
+
+---
