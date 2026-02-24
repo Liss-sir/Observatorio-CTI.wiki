@@ -12,7 +12,5 @@ Como visitante, quiero visualizar información pública del observatorio para co
 
 ## Criterios de Aceptación
 
-- El sistema debe permitir visualizar información sin necesidad de autenticación.
-- La información mostrada debe estar previamente validada.
-- No debe permitir modificación de datos públicos.
-- Debe garantizarse la protección de datos sensibles.
+- El sistema debe permitir a los visitantes visualizar perfiles de trabajo.
+- El sistema debe permitir a los visitantes navegar por la plataforma.
