@@ -1,10 +1,8 @@
 ---
 
-<div align="center">
-
-  © 2026 – Observatorio-CTI  
-  SENA – CDITI
-
-<div>
+<p align="center">
+  <strong> Observatorio-CTI </strong><br>
+  Fábrica de Software <strong>SENLOCK</strong> · SENA – CDITI
+</p>
 
 ---
