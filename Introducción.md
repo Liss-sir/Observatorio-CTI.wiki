@@ -32,7 +32,7 @@ El desarrollo del Observatorio-CTI permitirá:
 
 ## Objetivo General
 
-Diseñar e implementar una plataforma web que permita la gestión y análisis de necesidades tecnológicas empresariales del sector productivo risaraldense.
+Diseñar e implementar un proyecto que permita la gestión y análisis de necesidades tecnológicas empresariales del sector productivo risaraldense.
 
 ---
 
