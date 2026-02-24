@@ -15,3 +15,26 @@ Como empresa, quiero visualizar y modificar mi perfil empresarial para mantener 
 - La empresa debe poder visualizar su perfil.
 - La empresa debe poder modificar su perfil.
 - Los cambios deben guardarse correctamente.
+
+---
+
+## Escenarios (Given / When / Then)
+
+### Escenario 1: Visualizar perfil empresarial
+**Given** que la empresa tiene sesión iniciada  
+**When** accede a la sección de perfil  
+**Then** el sistema debe mostrar la información actual registrada  
+
+---
+
+### Escenario 2: Modificar perfil empresarial
+**Given** que la empresa está en la sección de editar perfil  
+**When** actualiza la información y guarda  
+**Then** el sistema debe almacenar los cambios correctamente  
+
+---
+
+### Escenario 3: Validación de campos obligatorios
+**Given** que la empresa deja campos obligatorios vacíos  
+**When** intenta guardar los cambios  
+**Then** el sistema debe mostrar un mensaje de validación y no guardar  
