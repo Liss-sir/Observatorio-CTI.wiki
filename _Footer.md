@@ -1,13 +1,13 @@
 ---
 
 ## Información del Proyecto
-
+<div align="center">
 Observatorio-CTI  
 Centro de Diseño e Innovación Tecnológica Industrial (CDITI)  
 SENA – Regional Risaralda  
 
 Proyecto desarrollado con fines académicos e institucionales en el marco de la Fábrica de Software SENLOCK.
-
+<div>
 ---
 
 ## Licencia y Uso
