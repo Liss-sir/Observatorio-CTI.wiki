@@ -13,6 +13,5 @@ Como empresa, quiero visualizar y modificar mi perfil empresarial para mantener 
 ## Criterios de Aceptación
 
 - La empresa debe poder visualizar su perfil.
-- La empresa debe poder editar su información.
-- El sistema debe validar los campos obligatorios.
+- La empresa debe poder modificar su perfil.
 - Los cambios deben guardarse correctamente.
