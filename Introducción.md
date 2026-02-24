@@ -1,5 +1,3 @@
-# Introducción
-
 ## Contexto
 
 El Observatorio-CTI surge como una iniciativa académica orientada a fortalecer la articulación entre el sector productivo y el sector formativo del departamento de Risaralda.
