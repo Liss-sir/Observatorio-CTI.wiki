@@ -7,7 +7,7 @@ Análisis de necesidades empresariales clasificadas por líneas tecnológicas y 
 
 ## Descripción General
 
-El Observatorio-CTI es una plataforma web orientada a la recolección, análisis y clasificación de necesidades tecnológicas empresariales del sector productivo del departamento de Risaralda.
+El Observatorio-CTI es un proyecto orientado a la recolección, análisis y clasificación de necesidades tecnológicas empresariales del sector productivo del departamento de Risaralda.
 
 El sistema permite estructurar información estratégica proveniente de empresas, organizarla por líneas tecnológicas y tecnologías emergentes, y generar insumos clave para la toma de decisiones académicas, investigativas y de planeación institucional.
 
