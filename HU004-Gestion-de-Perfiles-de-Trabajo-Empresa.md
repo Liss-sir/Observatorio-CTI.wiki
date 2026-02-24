@@ -13,6 +13,6 @@ Como empresa, quiero crear, modificar, visualizar y eliminar perfiles de trabajo
 ## Criterios de Aceptación
 
 - La empresa debe poder crear perfiles de trabajo.
-- La empresa debe poder modificar perfiles.
-- La empresa debe poder visualizar sus perfiles registrados.
-- La empresa debe poder eliminar perfiles.
+- La empresa debe poder modificar sus propios perfiles de trabajo.
+- La empresa debe poder visualizar perfiles de trabajo.
+- La empresa debe poder listar perfiles de trabajo.
