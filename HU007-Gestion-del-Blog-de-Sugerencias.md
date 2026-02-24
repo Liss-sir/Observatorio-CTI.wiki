@@ -12,8 +12,12 @@ Como usuario (Administrador o Empresa), quiero gestionar un blog de sugerencias 
 
 ## Criterios de Aceptación
 
-- El sistema debe permitir publicar sugerencias.
-- El sistema debe permitir visualizar sugerencias.
-- El sistema debe permitir editar sugerencias propias.
-- El sistema debe permitir eliminar sugerencias.
-- El administrador debe poder moderar el contenido publicado.
+- El sistema debe contar con un blog de sugerencias.
+- El administrador puede escribir sugerencias en el blog.
+- El administrador puede enviar sugerencias al blog.
+- El administrador puede modificar sugerencias enviadas.
+- El administrador puede cambiar el estado de las sugerencias.
+- La empresa puede escribir sugerencias en el blog.
+- La empresa puede enviar sugerencias al blog.
+- La empresa puede modificar sus sugerencias enviadas.
+- La empresa puede deshabilitar sus sugerencias enviadas.
