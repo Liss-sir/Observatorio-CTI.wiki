@@ -16,7 +16,7 @@ El desarrollo del **Observatorio-CTI – Observatorio de Perfiles Tecnológicos*
 | Control de versiones | Uso de Git y GitHub para gestión de cambios y ramas. |
 | Toma de decisiones | Las decisiones técnicas y funcionales se discutirán en reuniones de planeación. |
 | Colaboración | Se promoverá el apoyo mutuo ante bloqueos técnicos o funcionales. |
-| Seguimiento | Revisión periódica de avances y cumplimiento de historias de usuario. |
+| Seguimiento | Revisión periódica de avances. |
 
 ---
 
