@@ -12,7 +12,5 @@ Como usuario, quiero visualizar la sección de créditos para conocer el equipo 
 
 ## Criterios de Aceptación
 
-- El sistema debe mostrar los integrantes del proyecto.
-- La información debe estar visible para todos los usuarios.
-- Debe presentarse de forma clara y organizada.
-- No debe requerir autenticación para visualizarla.
+- El sistema debe llevar los créditos de las personas que lo desarrollaron.
+- Los créditos deben incluir: nombre completo, foto, área, rol y correo electrónico.
