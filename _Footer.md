@@ -7,7 +7,6 @@ Centro de Diseño e Innovación Tecnológica Industrial (CDITI)
 SENA – Regional Risaralda  
 
 Proyecto desarrollado con fines académicos e institucionales en el marco de la Fábrica de Software SENLOCK.
-<div>
 ---
 
 ## Licencia y Uso
@@ -21,3 +20,4 @@ La información contenida en el sistema tiene fines formativos y de análisis es
 SENA – Regional Risaralda
 
 ---
+<div>
