@@ -6,15 +6,24 @@
 
 ## Descripción
 
-Como empresa, quiero visualizar y modificar mi perfil empresarial para mantener actualizada mi información.
+Como empresa, quiero visualizar y modificar mi perfil empresarial para mantener actualizada la información registrada en el sistema.
 
 ---
 
 ## Criterios de Aceptación
 
-- La empresa debe poder visualizar su perfil.
-- La empresa debe poder modificar su perfil.
-- Los cambios deben guardarse correctamente.
+- El sistema debe permitir a la empresa visualizar su perfil.
+- El sistema debe permitir a la empresa modificar su perfil.
+- Los campos del perfil empresarial incluyen:
+  - Nombre de Empresa
+  - Correo
+  - Razón Social
+  - Nombre de Representante Legal
+  - Tipo de documento
+  - Número de documento
+- El sistema debe validar los campos obligatorios.
+- El sistema no debe permitir guardar información con campos obligatorios vacíos.
+- Las acciones realizadas deben registrarse en el historial del sistema.
 
 ---
 
