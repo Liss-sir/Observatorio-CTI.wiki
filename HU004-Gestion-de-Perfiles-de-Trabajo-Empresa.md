@@ -6,16 +6,25 @@
 
 ## Descripción
 
-Como empresa, quiero crear, modificar, visualizar y eliminar perfiles de trabajo para registrar adecuadamente mis necesidades tecnológicas.
+Como empresa, quiero crear y gestionar mis perfiles de trabajo para registrar mis necesidades empresariales dentro del sistema.
 
 ---
 
 ## Criterios de Aceptación
 
-- La empresa debe poder crear perfiles de trabajo.
-- La empresa debe poder modificar sus propios perfiles de trabajo.
-- La empresa debe poder visualizar perfiles de trabajo.
-- La empresa debe poder listar perfiles de trabajo.
+- El sistema debe permitir a la empresa crear perfiles de trabajo.
+- Para crear un perfil son obligatorios los siguientes campos:
+  - Nombre del perfil ocupacional
+  - Descripción
+  - Línea tecnológica
+  - Nivel de formación
+  - Cupos
+- El sistema debe permitir a la empresa modificar únicamente los perfiles creados por ella.
+- El sistema debe impedir que la empresa modifique perfiles creados por otros usuarios.
+- El sistema debe permitir visualizar perfiles de trabajo.
+- El sistema debe permitir listar perfiles de trabajo.
+- El sistema debe contar con un botón “Mis creaciones” para filtrar únicamente los perfiles creados por la empresa autenticada.
+- Las acciones realizadas deben registrarse en el historial del sistema.
 
 ---
 
@@ -29,7 +38,7 @@ Como empresa, quiero crear, modificar, visualizar y eliminar perfiles de trabajo
 ---
 
 ### Escenario 2: Modificar perfil propio
-**Given** que la empresa tiene un perfil de trabajo creado por ella  
+**Given** que la empresa tiene un perfil creado por ella  
 **When** edita la información y guarda  
 **Then** el sistema debe actualizar el perfil correctamente  
 
@@ -44,7 +53,7 @@ Como empresa, quiero crear, modificar, visualizar y eliminar perfiles de trabajo
 
 ### Escenario 4: Visualizar perfil de trabajo
 **Given** que la empresa selecciona uno de sus perfiles  
-**When** accede al detalle del perfil  
+**When** accede al detalle  
 **Then** el sistema debe mostrar la información completa del perfil  
 
 ---
@@ -52,4 +61,4 @@ Como empresa, quiero crear, modificar, visualizar y eliminar perfiles de trabajo
 ### Escenario 5: Listar perfiles de la empresa
 **Given** que la empresa accede al módulo de perfiles  
 **When** solicita ver el listado  
-**Then** el sistema debe mostrar los perfiles asociados a la empresa  
+**Then** el sistema debe mostrar los perfiles disponibles según los filtros aplicados  
