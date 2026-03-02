@@ -44,10 +44,3 @@ Como sistema, quiero registrar las acciones realizadas dentro de la plataforma p
 **Given** que existen acciones registradas  
 **When** un usuario autorizado consulta el historial  
 **Then** el sistema debe mostrar las acciones almacenadas  
-
----
-
-### Escenario 3: Intentar modificar registro histórico
-**Given** que un usuario intenta modificar un registro del historial  
-**When** realiza la acción  
-**Then** el sistema debe impedir la modificación del registro  
