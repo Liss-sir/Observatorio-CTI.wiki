@@ -6,14 +6,21 @@
 
 ## Descripción
 
-Como usuario, quiero visualizar la sección de créditos para conocer el equipo responsable del desarrollo del sistema.
+Como usuario del sistema, quiero visualizar la sección de créditos para conocer las personas responsables del desarrollo de la plataforma.
 
 ---
 
 ## Criterios de Aceptación
 
-- El sistema debe llevar los créditos de las personas que lo desarrollaron.
-- Los créditos deben incluir: nombre completo, foto, área, rol y correo electrónico.
+- El sistema debe contar con una sección de créditos.
+- Los créditos deben incluir la siguiente información de cada integrante:
+  - Nombre completo
+  - Foto
+  - Área
+  - Rol
+  - Correo electrónico
+- La sección de créditos debe ser visible para todos los usuarios.
+- No debe requerir autenticación para visualizar los créditos.
 
 ---
 
