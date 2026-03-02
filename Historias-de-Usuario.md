@@ -23,7 +23,7 @@ Las historias están formalizadas en el Excel oficial del proyecto e incluyen de
 | HU013 | Visualización de Estadísticas | Administrador | [Ver detalle](HU013-Visualizacion-de-Estadisticas) |
 | HU014 | Generación de Reportes Estadísticos | Administrador | [Ver detalle](HU014-Generacion-de-Reportes-Estadisticos) |
 | HU015 | Filtros Avanzados del Sistema | Administrador / Empresa | [Ver detalle](HU015-Filtros-Avanzados-del-Sistema) |
-| HU016 | Gestión de Catálogos Tecnológicos | Administrador | [Ver detalle](HU016-Gestion-de-Catalogos-Tecnologicos) |
+| HU016 | Gestión de Catálogos Tecnológicos | Administrador | [Ver detalle](HU016-Gestión-de-Catálogos-Tecnológicos) |
 
 ---
 
