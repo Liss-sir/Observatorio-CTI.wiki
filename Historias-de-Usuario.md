@@ -18,7 +18,7 @@ Las historias están formalizadas en el Excel oficial del proyecto e incluyen de
 | HU008 | Visualización Pública | Visitante | [Ver detalle](HU008-Visualizacion-Publica) |
 | HU009 | Auditoría del Sistema | Sistema | [Ver detalle](HU009-Auditoria-del-Sistema) |
 | HU010 | Visualización de Créditos | Todos | [Ver detalle](HU010-Visualizacion-de-Creditos) |
-| HU011 | Gestión de Programas de Formación | Administrador | [Ver detalle](HU011-Gestion-de-Programas-de-Formacion) |
+| HU011 | Gestión de Programas de Formación | Administrador | [Ver detalle](HU011-Gestión-de-Programas-de-Formación) |
 | HU012 | Gestión de Áreas de Conocimiento | Administrador | [Ver detalle](HU012-Gestion-de-Areas-de-Conocimiento) |
 | HU013 | Visualización de Estadísticas | Administrador | [Ver detalle](HU013-Visualizacion-de-Estadisticas) |
 | HU014 | Generación de Reportes Estadísticos | Administrador | [Ver detalle](HU014-Generacion-de-Reportes-Estadisticos) |
