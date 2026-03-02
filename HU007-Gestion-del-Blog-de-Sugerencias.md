@@ -6,21 +6,29 @@
 
 ## Descripción
 
-Como usuario (Administrador o Empresa), quiero gestionar un blog de sugerencias para permitir la participación y retroalimentación dentro del sistema.
+Como usuario del sistema (Administrador o Empresa), quiero gestionar sugerencias en el blog del sistema para permitir participación, retroalimentación y control de estado de las publicaciones.
 
 ---
 
 ## Criterios de Aceptación
 
 - El sistema debe contar con un blog de sugerencias.
-- El administrador puede escribir sugerencias en el blog.
-- El administrador puede enviar sugerencias al blog.
-- El administrador puede modificar sugerencias enviadas.
-- El administrador puede cambiar el estado de las sugerencias.
-- La empresa puede escribir sugerencias en el blog.
-- La empresa puede enviar sugerencias al blog.
-- La empresa puede modificar sus sugerencias enviadas.
-- La empresa puede deshabilitar sus sugerencias enviadas.
+- El administrador puede:
+  - Escribir sugerencias.
+  - Enviar sugerencias al blog.
+  - Modificar las sugerencias enviadas.
+  - Cambiar el estado de las sugerencias.
+- La empresa puede:
+  - Escribir sugerencias.
+  - Enviar sugerencias al blog.
+  - Modificar sus sugerencias enviadas.
+  - Deshabilitar sus sugerencias enviadas.
+- El sistema debe permitir cambiar el estado de las sugerencias.
+- Los estados disponibles son:
+  - Habilitado
+  - Deshabilitado
+- El sistema debe contar con una barra de filtrado por estado para el administrador.
+- Las acciones realizadas deben registrarse en el historial del sistema.
 
 ---
 
@@ -33,42 +41,35 @@ Como usuario (Administrador o Empresa), quiero gestionar un blog de sugerencias 
 
 ---
 
-### Escenario 2: Escribir sugerencia (Administrador o Empresa)
+### Escenario 2: Escribir sugerencia
 **Given** que el usuario está en el blog  
 **When** redacta una sugerencia  
-**Then** el sistema debe permitir guardar la sugerencia  
+**Then** el sistema debe permitir guardarla  
 
 ---
 
-### Escenario 3: Enviar sugerencia (Administrador o Empresa)
+### Escenario 3: Enviar sugerencia
 **Given** que existe una sugerencia redactada  
 **When** el usuario selecciona enviar  
 **Then** el sistema debe registrar la sugerencia como enviada  
 
 ---
 
-### Escenario 4: Modificar sugerencia enviada (Administrador)
-**Given** que el administrador tiene una sugerencia enviada  
+### Escenario 4: Modificar sugerencia
+**Given** que el usuario tiene una sugerencia creada  
 **When** edita la sugerencia y guarda  
-**Then** el sistema debe actualizar la sugerencia correctamente  
+**Then** el sistema debe actualizarla correctamente  
 
 ---
 
 ### Escenario 5: Cambiar estado de sugerencia (Administrador)
 **Given** que el administrador visualiza una sugerencia  
-**When** cambia el estado de la sugerencia  
-**Then** el sistema debe guardar el nuevo estado  
+**When** cambia su estado  
+**Then** el sistema debe guardar el nuevo estado correctamente  
 
 ---
 
-### Escenario 6: Modificar sugerencia propia (Empresa)
-**Given** que la empresa tiene una sugerencia creada por ella  
-**When** edita la sugerencia y guarda  
-**Then** el sistema debe actualizar la sugerencia correctamente  
-
----
-
-### Escenario 7: Deshabilitar sugerencia propia (Empresa)
-**Given** que la empresa tiene una sugerencia creada por ella  
-**When** selecciona deshabilitar  
-**Then** el sistema debe marcar la sugerencia como deshabilitada  
+### Escenario 6: Filtrar sugerencias por estado
+**Given** que el administrador accede al módulo del blog  
+**When** aplica el filtro por estado  
+**Then** el sistema debe mostrar únicamente las sugerencias que coinciden con el estado seleccionado  
