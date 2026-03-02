@@ -6,17 +6,30 @@
 
 ## Descripción
 
-Como usuario (Administrador o Empresa), quiero registrarme, iniciar sesión, recuperar contraseña y cerrar sesión para gestionar mi acceso de forma segura.
+Como usuario (Administrador o Empresa), quiero registrarme, iniciar sesión, recuperar contraseña y cerrar sesión para gestionar mi acceso de forma segura al sistema.
 
 ---
 
 ## Criterios de Aceptación
 
-- El sistema debe permitir el registro con los campos definidos (Nombre de empresa, correo, razón social, datos de contacto, tipo y número de documento, contraseña).
-- El sistema debe verificar el correo enviando un mensaje de validación.
-- El sistema debe permitir iniciar sesión con correo y contraseña.
-- El sistema debe permitir recuperación de contraseña mediante correo.
-- El sistema debe enviar un código de verificación para recuperación.
+- El sistema debe permitir el registro de usuarios.
+- Para registrarse son obligatorios los siguientes campos:
+  - Nombre de Empresa
+  - Correo
+  - Razón Social
+  - Nombre de Representante Legal
+  - Tipo de documento
+  - Número de documento
+  - Contraseña
+- El sistema debe verificar que el correo registrado sea verídico.
+- El sistema debe enviar un mensaje de verificación al correo registrado.
+- La cuenta no debe activarse hasta confirmar el correo.
+- El sistema debe permitir iniciar sesión con:
+  - Correo
+  - Contraseña
+- El sistema debe permitir recuperar la contraseña mediante correo.
+- Para recuperar contraseña es obligatorio ingresar el correo registrado.
+- El sistema debe enviar un código de verificación al correo registrado.
 - El sistema debe permitir restablecer la contraseña.
 - El sistema debe permitir cerrar sesión.
 
@@ -31,10 +44,10 @@ Como usuario (Administrador o Empresa), quiero registrarme, iniciar sesión, rec
 
 ---
 
-### Escenario 2: Registro con correo inválido
+### Escenario 2: Registro con campos incompletos
 **Given** que el usuario está en el formulario de registro  
-**When** ingresa un correo con formato inválido  
-**Then** el sistema debe mostrar un mensaje de error  
+**When** deja campos obligatorios vacíos  
+**Then** el sistema debe mostrar un mensaje de validación y no permitir el registro  
 
 ---
 
