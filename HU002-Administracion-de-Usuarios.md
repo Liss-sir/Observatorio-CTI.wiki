@@ -6,17 +6,21 @@
 
 ## Descripción
 
-Como administrador, quiero gestionar usuarios del sistema para administrar sus roles y permisos.
+Como administrador, quiero gestionar los usuarios registrados en la plataforma para controlar su acceso y estado dentro del sistema.
 
 ---
 
 ## Criterios de Aceptación
 
-- El sistema debe permitir visualizar usuarios registrados.
-- El sistema debe permitir listar usuarios registrados.
-- El sistema debe permitir modificar la información de usuarios.
-- El sistema debe permitir habilitar usuarios.
-- El sistema debe permitir deshabilitar usuarios.
+- El sistema debe permitir visualizar los usuarios registrados.
+- El sistema debe permitir listar los usuarios registrados.
+- El sistema debe permitir modificar la información de los usuarios.
+- El sistema debe permitir cambiar el estado de los usuarios.
+- Los estados disponibles son:
+  - Habilitado
+  - Deshabilitado
+- El sistema debe contar con una barra de filtrado por estado en el módulo de gestión de usuarios.
+- El sistema debe registrar las acciones realizadas en el historial del sistema.
 
 ---
 
@@ -36,14 +40,14 @@ Como administrador, quiero gestionar usuarios del sistema para administrar sus r
 
 ---
 
-### Escenario 3: Habilitar usuario
-**Given** que un usuario está deshabilitado  
-**When** el administrador lo habilita  
-**Then** el usuario debe poder iniciar sesión  
+### Escenario 3: Cambiar estado del usuario
+**Given** que existe un usuario registrado  
+**When** el administrador cambia su estado a Deshabilitado  
+**Then** el sistema debe impedir el acceso del usuario  
 
 ---
 
-### Escenario 4: Deshabilitar usuario
-**Given** que el administrador deshabilita un usuario  
-**When** el usuario intenta iniciar sesión  
-**Then** el sistema debe impedir el acceso  
+### Escenario 4: Filtrar usuarios por estado
+**Given** que el administrador se encuentra en el módulo de usuarios  
+**When** aplica el filtro por estado (Habilitado / Deshabilitado)  
+**Then** el sistema debe mostrar únicamente los usuarios que coinciden con el estado seleccionado  
